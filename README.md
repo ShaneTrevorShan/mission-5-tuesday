@@ -1,4 +1,4 @@
-# Mission 8 — Names API (Starter)
+# Mission 5 — Names API (Starter)
 
 A small Express server that stores names in memory. By the end of
 today's session, classmates will be able to add their name to a shared

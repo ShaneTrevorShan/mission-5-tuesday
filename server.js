@@ -16,7 +16,7 @@ app.use(express.json());
 let names = [];
 
 app.get("/", (req, res) => {
-  res.send("Mission 8 Names API is running!");
+  res.send("Mission 5 Names API is running!");
 });
 
 app.get("/names", (req, res) => {
