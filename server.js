@@ -20,11 +20,13 @@ app.get("/", (req, res) => {
 });
 
 app.get("/names", (req, res) => {
-  // your code here
+  res.json(names);
 });
 
 app.post("/names", (req, res) => {
-  // your code here
+  const { name } = req.body;
+  names.push(name);
+  res.status(201).json({ message: `${name} added!`, names });
 });
 
 app.listen(PORT, () => {
